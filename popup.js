@@ -1,6 +1,6 @@
 const MIN_SPEED = 0.1;
 const MAX_SPEED = 16.0;
-const SPEED_STEP_FINE = 0.05;
+const SPEED_STEP_FINE = 0.25;
 const SPEED_STEP_COARSE = 0.25;
 
 const elements = {
