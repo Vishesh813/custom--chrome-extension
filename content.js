@@ -501,33 +501,6 @@ function handleKeydown(event) {
       event.preventDefault();
       bumpSpeed(-0.25);
       break;
-    case "r":
-      event.preventDefault();
-      setSpeed(DEFAULT_SPEED);
-      break;
-    case "]":
-      event.preventDefault();
-      bumpSpeed(0.25);
-      break;
-    case "[":
-      event.preventDefault();
-      bumpSpeed(-0.25);
-      break;
-    case "=":
-    case "+":
-      event.preventDefault();
-      bumpSpeed(0.25);
-      break;
-    case "-":
-      event.preventDefault();
-      bumpSpeed(-0.25);
-      break;
-    case "0":
-      if (event.shiftKey) {
-        event.preventDefault();
-        setSpeed(DEFAULT_SPEED);
-      }
-      break;
     case "v":
       if (event.shiftKey) {
         event.preventDefault();
